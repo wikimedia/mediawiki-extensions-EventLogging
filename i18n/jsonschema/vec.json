@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"jsonschema-badidref": "idref mìa vàłido: \"$1\"",
+	"jsonschema-idconvert": "Inposìbiłe convertir var in id: <code>$1</code>",
+	"jsonschema-invalidkey": "Ciave mìa vàłida \"$1\" in \"$2\"",
+	"jsonschema-invalidempty": "Strutura dati voda mìa vàłida par sto schema",
+	"jsonschema-invalidnode": "Nodo mìa vàłido: se spetava \"$1\", risevùo \"$2\". Percorso: \"$3\"",
+	"jsonschema-invalid-missingfield": "Manca el canpo obłigatorio \"$1\"",
+	"jsonschema-invalid-notinenum": "El vałor <code>$1</code> no'l xe inte l'enumerasion par ła proprietà $2",
+	"apihelp-jsonschema-summary": "Otien na pàjina JSON Schema.",
+	"apihelp-jsonschema-param-revid": "ID de ła revixion del schema.",
+	"apihelp-jsonschema-param-title": "Nome del schema.",
+	"apihelp-jsonschema-example-1": "Otien el schema par ła revixion 1234",
+	"apihelp-jsonschema-example-2": "Otien el schema par l'ùltima revixion de Schema:Test"
+}
