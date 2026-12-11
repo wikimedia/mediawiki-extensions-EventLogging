@@ -1,0 +1,17 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"eventlogging-desc": "Framework par ła rejistrasion dei eventi da còdaze lato client",
+	"eventlogging-invalid-json": "JSON mìa vàłido",
+	"eventlogging-revision-id": "Revixion $1",
+	"eventlogging-code-sample-logging-on-server-side": "Rejistrasion tramite PHP",
+	"eventlogging-code-sample-module-setup-json": "Configurasion de extension.json par ła rejistrasion tramite JavaScript",
+	"eventlogging-code-sample-logging-on-client-side": "Rejistrasion tramite JavaScript",
+	"eventlogging-error-move-source": "No se połe canbiar el nome de łe pàjine Schema",
+	"eventlogging-error-move-destination": "No se połe canbiar el nome de łe pàjine trasformandołe in pàjine Schema",
+	"namespaceinfo-description-ns470": "Spàsio dei nomi par i schemi doparà par vałidar i eventi de anàłixi",
+	"namespaceinfo-description-ns471": "Pàjine de discusion par łe pàjine inte'l spàsio dei nomi Schema"
+}
