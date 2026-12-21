@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"jsonschema-badidref": "خراب idref: \"$1\"",
+	"jsonschema-idconvert": "var کوں id وچ بدلیا کائنی ونڄ سڳدا: <code>$1</code>",
+	"jsonschema-invalidkey": "\"$2\" وچ غلط کلید \"$1\"",
+	"jsonschema-invalidempty": "خالی ڈیٹا بݨتر ایں سکیما نال درست کائنی",
+	"jsonschema-invalidnode": "غلط نوڈ: \"$1\" دی توقع ہئی، \"$2\" ملیا۔ رستہ: \"$3\"",
+	"jsonschema-invalid-missingfield": "لوڑیندا خانہ \"$1\" گم ہے",
+	"jsonschema-invalid-notinenum": "قدر <code>$1</code> خاصیت $2 کیتے enum وچ کائنی",
+	"apihelp-jsonschema-summary": "JSON Schema صفحہ گھنو۔",
+	"apihelp-jsonschema-param-revid": "Schema نظرثانی ID۔",
+	"apihelp-jsonschema-param-title": "Schema ناں۔",
+	"apihelp-jsonschema-example-1": "نظرثانی 1234 کیتے schema گھنو",
+	"apihelp-jsonschema-example-2": "Schema:Test دی سب توں حالیہ نظرثانی کیتے schema گھنو"
+}
