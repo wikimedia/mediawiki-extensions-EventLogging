@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"eventlogging-desc": "کلائنٹ پاسے دے کوڈ توں ایونٹس لاگ کرݨ کیتے فریم ورک",
+	"eventlogging-invalid-json": "غلط JSON",
+	"eventlogging-revision-id": "ترامیم $1",
+	"eventlogging-code-sample-logging-on-server-side": "PHP لاگنگ",
+	"eventlogging-code-sample-module-setup-json": "JavaScript لاگنگ کیتے extension.json سیٹ اپ",
+	"eventlogging-code-sample-logging-on-client-side": "JavaScript لاگنگ",
+	"eventlogging-error-move-source": "سکیما صفحات دا ناں کائنی بدلیا ونڄ سڳدا",
+	"eventlogging-error-move-destination": "صفحات دا ناں بدل کے سکیما صفحات کائنی بݨائے ونڄ سڳدے"
+}
