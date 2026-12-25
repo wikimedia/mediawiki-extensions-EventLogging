@@ -6,5 +6,6 @@
 		]
 	},
 	"jsonschema-invalidnode": "Ongültege Knuet: „$1“ erwaart, „$2“ kritt. Pad: „$3“",
-	"jsonschema-invalid-missingfield": "Dat obligatorescht Feld \"$1\" feelt"
+	"jsonschema-invalid-missingfield": "Dat obligatorescht Feld \"$1\" feelt",
+	"apihelp-jsonschema-param-title": "Scheemanumm."
 }
